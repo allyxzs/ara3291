@@ -1,0 +1,33 @@
+{
+ "n": 3291,
+ "name": "Upholstery Batch Estimator",
+ "function": "estimates yield, losses and material per finished piece in a upholstery batch",
+ "palette": "#c084fc",
+ "layout": "grid",
+ "port": 32910,
+ "defaults": [
+  10.0,
+  1.0,
+  17.0,
+  36.0
+ ],
+ "result": [
+  8.0,
+  1.25,
+  45.0,
+  2.0
+ ],
+ "inputs": [
+  "Material in batch (m²)",
+  "Finished pieces per unit",
+  "Loss rate (%)",
+  "Price per unit of foam and fabric"
+ ],
+ "outputs": [
+  "Finished pieces",
+  "Material per piece",
+  "Material cost per piece",
+  "Pieces lost to waste"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M38 14 V62 M38 62 H88 V100 M88 62 V100 M38 62 V100 M38 38 H74\" stroke=\"#c084fc\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+}
